@@ -1,3 +1,3 @@
 # Starting-something-new
 My first Git Repository.
-Author - Amber Relay
+Author - Amber Relay(me)
